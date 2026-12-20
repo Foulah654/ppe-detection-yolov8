@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.py[cod]
+
+data/
+runs/
+outputs/
+
+*.pt
+*.pth
+*.onnx
+*.jpg
+*.jpeg
+*.png
